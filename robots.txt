@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://liranraz99-netizen.github.io/razore-1045/sitemap.xml
+Sitemap: https://1045.co.il/sitemap.xml
